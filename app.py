@@ -208,9 +208,9 @@ if df is None:
 # --- TABLEAU DE BORD PRINCIPAL (UNE FOIS LE DF CHARGÉ) ---
 if df is not None:
     # Navigation latérale
-    st.sidebar.image("https://upload.wikimedia.org/wikipedia/commons/e/e9/Schlumberger_logo.svg", use_container_width=True)
+    st.sidebar.markdown('<p style="color:#FFFFFF; font-size:20px; font-weight:800; line-height:1.3; margin:0;">Well Telemetry Dashboard — données Volve</p>', unsafe_allow_html=True)
     st.sidebar.markdown("<br>", unsafe_allow_html=True)
-    
+
     st.sidebar.markdown('<p class="sidebar-section-title">🖥️ CORE COGNITIVE NODE</p>', unsafe_allow_html=True)
     
     well_col = 'WELL_BORE_CODE' if 'WELL_BORE_CODE' in df.columns else df.select_dtypes(include=['object', 'category']).columns[0]
